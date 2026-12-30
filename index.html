@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GOLDENSTILE_18K</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <style>
+    /* COLORES: cámbialos aquí */
+    :root { --fondo: #faf8f3; --principal: #14120f; --dorado: #c9a14e; }
+    body { margin: 0; font-family: Poppins, Arial, sans-serif; font-weight: 300; line-height: 1.7; background: var(--fondo); color: #222; text-align: center; }
+    h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; }
+    header { background: var(--principal); color: var(--dorado); padding: 20px 10px; }
+    header img { width: 90px; border-radius: 50%; }
+    header h1 { margin: 8px 0 14px; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    nav button { font: 500 15px Poppins, Arial, sans-serif; background: none; color: var(--dorado); border: 1px solid var(--dorado); border-radius: 30px; padding: 9px 18px; cursor: pointer; }
+    nav button.activo { background: var(--dorado); color: var(--principal); }
+    section { display: none; max-width: 850px; margin: auto; padding: 30px 18px; min-height: 55vh; }
+    section.activo { display: block; }
+    h2 { font-size: 28px; }
+    .caja { background: white; border-radius: 14px; padding: 8px 24px; margin-bottom: 20px; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+    .catalogo { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 240px)); justify-content: center; gap: 18px; }
+    .tarjeta { background: white; border-radius: 14px; padding: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+    .tarjeta img { width: 100%; border-radius: 10px; }
+    .precio { font-size: 20px; font-weight: 500; }
+    .boton { display: inline-block; background: var(--principal); color: var(--dorado); padding: 10px 26px; margin: 6px; border-radius: 30px; text-decoration: none; }
+    footer { background: var(--principal); color: var(--dorado); padding: 18px; }
+    /* Orden de la página de Inicio */
+    #inicio { max-width: 680px; }
+    #inicio .caja { padding: 24px 28px; text-align: left; border-top: 4px solid var(--dorado); }
+    #inicio h2 { text-align: center; margin: 0 0 16px; font-size: 24px; }
+    #inicio p { margin: 0 0 14px; line-height: 1.8; }
+    #inicio p:last-child { margin-bottom: 0; }
+    /* Inicio en dos columnas */
+    #inicio { max-width: 1000px; }
+    #inicio.activo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; align-content: center; }
+    #inicio .caja { margin: 0; padding: 36px 30px; text-align: center; border: 1px solid var(--dorado); border-radius: 0; }
+    #inicio .caja:first-child { background: var(--principal); color: #f3ead3; }
+    #inicio .caja:first-child h2, #inicio .caja:first-child strong { color: var(--dorado); }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="fotos/logo.jpg" alt="Logo">
+    <h1>GOLDENSTILE_18K</h1>
+    <nav>
+      <button data-ir="inicio">Inicio</button>
+      <button data-ir="productos">Productos</button>
+      <button data-ir="experiencias">Experiencias</button>
+      <button data-ir="comprar">Cómo comprar</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. INICIO -->
+    <section id="inicio">
+      <div class="caja">
+        <h2>¿Quiénes somos?</h2>
+  <p><br><br><br>Somos <strong>GOLDENSTILE_18K</strong>, un emprendimiento de
+  manillas y anillos tejidos, y aretes. Calidad y elegancia.</p>
+      </div>
+      <div class="caja">
+        <h2>Nuestra historia</h2>
+  <p>En GOLDENSTILE_18K empezamos con una idea clara: no hay que gastarse tanta plata para andar bien puesto y con accesorios que de verdad aguanten. Traemos joyería en oro laminado 18k y tejemos pulseras a mano con balines.
+</p>
+  <p>Todo sale de acá, de Armenia, Quindío, con la mejor energía. Apenas estamos creciendo y no somos ninguna empresa gigante, por eso cada pedido vale oro: te atendemos de una y te lo mandamos seguro a donde estés.</p>
+      </div>
+    </section>
+
+    <!-- 2. PRODUCTOS -->
+    <section id="productos">
+      <h2>Nuestros productos</h2>
+      <div class="catalogo">
+      <div class="tarjeta">
+        <img src="fotos/escarlata.jpg" alt="Manilla personalizada america de cali">
+        <small>Pulseras</small>
+        <h3>Manilla personalizada america de cali</h3>
+        <p class="precio">$90.000</p>
+        <a class="boton" href="https://wa.me/573043014316?text=Hola%20la%20estoy%20interesad@%20en%20la%20manilla%20personalizada%20de%20america%20de%20cali">comprar</a>
+      </div>
+      <div class="tarjeta">
+        <img src="fotos/bolsa.jpg" alt="Manilla tejida bolsa de dinero">
+        <small>Pulseras</small>
+        <h3>Manilla tejida bolsa de dinero</h3>
+        <p class="precio">$90.000</p>
+        <a class="boton" href="https://wa.me/573043014316?text=Hola%20estoy%20interesad@%20en%20la%20manilla%20tejida%20de%20bolsa%20de%20dinero">comprar</a>
+      </div>
+      <div class="tarjeta">
+        <img src="fotos/destellos.jpg" alt="Anillo un carril diamantado">
+        <small>Anillos</small>
+        <h3>Anillo un carril diamantado</h3>
+        <p class="precio">$60.000</p>
+        <a class="boton" href="https://wa.me/573043014316?text=Hola%20estoy%20interesad@%20en%20el%20anillo%20un%20carril%20diamantado">comprar</a>
+      </div>
+      <div class="tarjeta">
+        <img src="fotos/doble.jpg" alt="Anillo doble carril ">
+        <small>Anillos</small>
+        <h3>Anillo doble carril </h3>
+        <p class="precio">$70.000</p>
+        <a class="boton" href="https://wa.me/573043014316?text=Hola%20estoy%20interesad@%20en%20un%20anillo%20doble%20carril">comprar</a>
+      </div>
+      <div class="tarjeta">
+        <img src="fotos/aretes.jpg" alt="Aretes virgen milagrosa">
+        <small>Aretes</small>
+        <h3>Aretes virgen milagrosa</h3>
+        <p class="precio">$70.000</p>
+        <a class="boton" href="https://wa.me/573043014316?text=Hola%20estoy%20interesad@%20en%20los%20aretes%20de%20virgen%20milagrosa">comprar</a>
+      </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCIAS -->
+    <section id="experiencias">
+      <h2>Experiencias de nuestros clientes</h2>
+      <div class="caja">
+        <p>¿Ya tienes una de nuestras piezas? <br>Cuéntanos tu experiencia.</p>
+        <a class="boton" href="https://wa.me/573043014316?text=Quiero%20contar%20mi%20experiencia">Enviar mi experiencia</a>
+      </div>
+    </section>
+
+    <!-- 4. CÓMO COMPRAR -->
+    <section id="comprar">
+      <div class="caja">
+        <h2>¿Cómo comprar?</h2>
+  <p>1. Escoge tu pieza.<br>
+     2. Toca el botón "Pedir".<br>
+     3. Acordamos el pago y la entrega por WhatsApp.</p>
+        <a class="boton" href="https://wa.me/573043014316">WhatsApp 304 301 4316</a>
+        <a class="boton" href="https://www.tiktok.com/@goldenstile18k">TikTok @goldenstile18k</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>GOLDENSTILE_18K</footer>
+
+  <script>
+    // Muestra solo la sección del botón que se toca
+    function mostrar(nombre) {
+      document.querySelectorAll("section").forEach(s => s.classList.toggle("activo", s.id === nombre));
+      document.querySelectorAll("nav button").forEach(b => b.classList.toggle("activo", b.dataset.ir === nombre));
+    }
+    document.querySelectorAll("nav button").forEach(b => b.onclick = () => mostrar(b.dataset.ir));
+    mostrar("inicio");
+  </script>
+</body>
+</html>
